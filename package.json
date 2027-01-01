@@ -1,0 +1,22 @@
+{
+  "name": "ollama-safe-prune",
+  "version": "0.1.0",
+  "description": "Safe, dry-run-first CLI and library to remove Ollama model manifests and unreferenced blobs",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "ollama-safe-prune": "./ollama-safe-prune.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "ollama",
+    "prune",
+    "blobs",
+    "cleanup"
+  ]
+}
